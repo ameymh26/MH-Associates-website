@@ -49,12 +49,13 @@ const services = [
       "Compiling product-wise profitability for management decisions",
       "Identifying cost-control areas and corresponding measures",
       "Implementing budgetary systems and forecasting",
-      "Periodic review of cost controls and budgetary effectiveness"
+      "Periodic review of cost controls and budgetary effectiveness",
+      "Cost audit, compliance and filing of Cost Audit reports with the ROC"
     ]
   },
   {
     id: "audit", num: "04", name: "Internal Audit",
-    short: "Internal, stock, cost and inventory audits with practical fixes.",
+    short: "Internal, stock and inventory audits with practical fixes.",
     body: [
       "Internal audit across all functions and departments",
       "Study of commercial processes from material requirement to sales realisation",
@@ -62,7 +63,7 @@ const services = [
       "Identifying weak or missing controls, with recommendations",
       "Physical stock counting and books-vs-physical reconciliation",
       "Inventory ageing and obsolescence analysis",
-      "Cost audit, compliance and filing of Cost Audit reports with the ROC"
+      "Submission of periodic reports & obtaining implementation status" 
     ]
   },
   {
@@ -93,32 +94,29 @@ const services = [
     ]
   },
 
-  /* ------------------------------------------------------------------
-     DRAFT CONTENT — services 07 and 08 were added in the latest change
-     list without any bullet points, so the bullets below are placeholder
-     wording written to match the other services. Please review / replace.
-     ------------------------------------------------------------------ */
+
   {
     id: "supply-chain", num: "07", name: "Supply Chain Management",
-    short: "Procurement, inventory and logistics systems that protect margins.",
+    short: "Implementing industry best supply chain practices and providing end to end solutions",
     body: [
-      "Review of procurement processes and vendor evaluation",
-      "Material requirement planning and inventory-level setting",
-      "Inventory control, ageing and obsolescence management",
-      "Logistics and freight cost analysis",
-      "Working-capital optimisation across the supply chain",
-      "Compiling SOPs and performance indicators for supply chain functions"
+      "Demand Forecasting and Planning",
+      "Review of present incoming and outgoing freight cost",
+      "Reviewing current C&F expenses",
+      "Establishing correlation between supply chain cost and sales",
+      "Logistics and Route Optimization",
+      "End to end inventory management",
+      "Implementing industry best supply chain practices with periodic reviews"
     ]
   },
   {
     id: "compliance", num: "08", name: "Compliance Solutions",
-    short: "Statutory compliance mapping, tracking and periodic review.",
+    short: "Maintenance of secretarial records and filing on due dates",
     body: [
-      "Mapping of statutory and regulatory compliance applicable to the business",
-      "Compliance calendar and due-date tracking",
-      "Periodic compliance review and reporting to management",
-      "Support during statutory inspections and audits",
-      "Compiling compliance checklists, SOPs and internal-control frameworks"
+      "Stating board meeting requirements and maintenance of MoM",
+      "Submission of timely Statutory Audit and Financial Statements",
+      "Stating AGM requirements and maintenance of MoM",
+      "Annual Return Filing (Form MGT-7)",
+      "Director KYC (DIR-3 KYC)"
     ]
   }
 ];
